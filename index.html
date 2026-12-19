@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stephane Morera GitHub Pages</title>
+  <meta name="description" content="Open source projects by Stephane Morera, including EVO, a free open source macOS wavetable synthesizer plugin (AU, VST3, Standalone).">
+  <link rel="canonical" href="https://stephanemorera88-spec.github.io/">
+  <meta name="color-scheme" content="dark">
+  <style>
+    :root {
+      --bg: #050507;
+      --panel: #0e0e13;
+      --line: #23232d;
+      --text: #ecebf2;
+      --dim: #9a98a8;
+      --accent: #f0a23c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 2rem 1.25rem;
+      background: var(--bg);
+      color: var(--text);
+      font: 17px/1.6 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      width: 100%;
+      max-width: 40rem;
+      padding: 2rem;
+      border: 1px solid var(--line);
+      border-radius: 1rem;
+      background: var(--panel);
+    }
+    h1 { margin: 0 0 0.5rem; font-size: 1.75rem; letter-spacing: -0.02em; }
+    p { margin: 0 0 1.25rem; color: var(--dim); }
+    ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.75rem; }
+    a.card {
+      display: block;
+      padding: 1rem 1.15rem;
+      border: 1px solid var(--line);
+      border-radius: 0.75rem;
+      color: var(--text);
+      text-decoration: none;
+    }
+    a.card:hover, a.card:focus-visible { border-color: var(--accent); outline: none; }
+    .title { display: block; font-weight: 600; color: var(--accent); }
+    .desc { display: block; font-size: 0.92rem; color: var(--dim); margin-top: 0.2rem; }
+    footer { margin-top: 1.5rem; font-size: 0.85rem; color: var(--dim); }
+    footer a { color: var(--text); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Stephane Morera</h1>
+    <p>Open source audio software and web projects.</p>
+    <ul>
+      <li>
+        <a class="card" href="https://stephanemorera88-spec.github.io/evo/">
+          <span class="title">EVO Synthesizer</span>
+          <span class="desc">Free open source macOS wavetable synthesizer (AU, VST3, Standalone) with a live 3D creature interface.</span>
+        </a>
+      </li>
+      <li>
+        <a class="card" href="https://github.com/stephanemorera88-spec/evo">
+          <span class="title">EVO Source Code on GitHub</span>
+          <span class="desc">Releases, macOS installer, DSP engine, and documentation.</span>
+        </a>
+      </li>
+    </ul>
+    <footer>
+      <a href="https://stephanemorera.com">stephanemorera.com</a>
+    </footer>
+  </main>
+</body>
+</html>
